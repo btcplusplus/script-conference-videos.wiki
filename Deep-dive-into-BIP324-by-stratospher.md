@@ -40,8 +40,8 @@ Key benefits include:
 * Improved Privacy: Encrypted communications make it harder for adversaries to track transactions or map the network.
 * Enhanced Security: The protocol reduces the risk of attacks that could disrupt network functionality or compromise user data.
 * Long-Term Viability: By modernizing the P2P layer, BIP324 positions Bitcoin to remain competitive and secure in a rapidly evolving technological landscape.
-* Challenges and Next Steps
-* While the advantages of BIP324 are clear, the presenter acknowledged challenges in its adoption. For the protocol to succeed, a significant portion of the network must upgrade to support the new standard. This requires coordinated efforts among developers, miners, and node operators to ensure a smooth transition.
+### Challenges and Next Steps
+While the advantages of BIP324 are clear, the presenter acknowledged challenges in its adoption. For the protocol to succeed, a significant portion of the network must upgrade to support the new standard. This requires coordinated efforts among developers, miners, and node operators to ensure a smooth transition.
 
 The presenter also emphasized the importance of rigorous testing and peer review to identify potential vulnerabilities and refine the protocol before widespread deployment.
 
