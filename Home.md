@@ -1,3 +1,5 @@
+Welcome to bitcoin++ conference script edition | May 2024 | Austin, TX
+
 These presentations were recorded in May 2024 in Austin, TX during bitcoin++ conference, script edition. Full agenda at [https://btcpp.dev/conf/atx24](https://btcpp.dev/conf/atx24).
 
 ### Why Bitcoin script? 
